@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD033 MD013 MD036 MD041-->
 <div align="center">
 
-<h3>🦉 Owloops</h3>
+<h3>Owloops</h3>
 
 <p><strong>CLI tools that work</strong></p>
 
