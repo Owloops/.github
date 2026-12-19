@@ -5,7 +5,7 @@
 
 <p><strong>dev tools that work</strong></p>
 
-[GitHub](https://github.com/owloops) • [Discord](https://discord.gg/aFrPHspzzs) • [YouTube](https://www.youtube.com/@owloops)
+[GitHub](https://github.com/owloops) • [Discord](https://discord.gg/rvPYVC2TzX) • [YouTube](https://www.youtube.com/@owloops)
 
 </div>
 
